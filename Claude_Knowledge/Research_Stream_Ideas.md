@@ -4541,3 +4541,6 @@ No new standalone idea. SpaceX observation: the FAA's Starbase PEIS (up to 456 l
 
 ## 2026-11-28 scouting note
 **Idea: Blame target as a boundary condition for tariff-messaging effects.** Gap: early polls (RetailWire Aug 2026 snippet) suggest consumers blame government far more than brands (45% vs 12%), while the Columbia itemization work finds disclosure still lowers fairness/WTP. Question: when blame is already government-directed, does corporate tariff messaging (absorb vs pass-through) still move trust and intent? Tractable: extends Tariff Study 2 with the Block 4b locus items; cheap add-on, no new corpus. Method: moderated mediation (messaging -> perceived fairness -> intent; moderator blame locus), PLS-SEM. Venue: JCM special issue as part of Study 2, or Journal of Public Policy & Marketing. Source quality is snippet-level; verify before relying on it.
+
+## 2026-11-29 scouting note
+No new standalone idea. Meat observation: BLS ground beef fell Aug 6.923 to Oct 6.755 $/lb right after the Proclamation 11059 quota expansion, while the headline politics said "beef prices are soaring." A small Study 1/2 stimulus could contrast the actual monthly price path with the claimed one (fact-vs-narrative gap). Two months of data only; flag, not started.
