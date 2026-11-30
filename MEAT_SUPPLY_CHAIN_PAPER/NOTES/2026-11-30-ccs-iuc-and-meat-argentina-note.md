@@ -1,0 +1,2 @@
+# 2026-11-30 — Meat: Proclamation 11059 and Argentina (search-level)
+Search summaries say 11059's extra 300,000 mt (three 100,000 mt tranches; tranche 3 Oct 31-Nov 30) goes entirely to the "other countries" line and does not touch Argentina's separate 11010 allocation (80,000 mt; its tranche 3 closed 9/30, tranche 4 10/1-12/31). Two sources phrase the clause differently (clause 4 vs clause 8). Our 10-12 note read the 11059 text directly; check it before using this. No tranche 3 fill data found. Window closes today; recheck 12-03.

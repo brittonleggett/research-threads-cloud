@@ -4544,3 +4544,6 @@ No new standalone idea. SpaceX observation: the FAA's Starbase PEIS (up to 456 l
 
 ## 2026-11-29 scouting note
 No new standalone idea. Meat observation: BLS ground beef fell Aug 6.923 to Oct 6.755 $/lb right after the Proclamation 11059 quota expansion, while the headline politics said "beef prices are soaring." A small Study 1/2 stimulus could contrast the actual monthly price path with the claimed one (fact-vs-narrative gap). Two months of data only; flag, not started.
+
+## 2026-11-30 scouting note
+No new standalone idea. CCS observation: the IUC's own docket page shows Summit's response to South Dakota's eminent-domain ban was a legal re-route (8 counties dropped, new condition tying construction to an approved sequestration site and route). That is a documented "regulatory re-framing after a rival state's ban" episode, a codable theme for the CCS legitimacy chain alongside the property-rights vs. public-purpose split (11-21). Source: primary agency page, page-level read.
