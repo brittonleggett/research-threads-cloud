@@ -4562,3 +4562,6 @@ No new standalone idea. CCS observation: the IUC's own docket page shows Summit'
 
 ## 2026-12-05 scouting note
 **Idea: Closed legal channels and the shift to process comment (Boca Chica as a natural experiment).** Gap: Boca Chica opponents lost the beach-access suit on immunity grounds (Tex. Sup. Ct., June 19, 2026) while a federal NWR land-swap suit and the FAA's Starbase PEIS scoping (now closing Dec 7) stay open. Whether public rhetoric moves from rights/access claims to procedural/environmental-review claims after a legal loss is untested and tractable with public comments (docket FAA-2026-12808) plus news. Method: dictionary/AI-assisted thematic coding of pre- vs post-June 2026 comments and coverage, human Phase 3. Venue: Review of Policy Research or Society & Natural Resources. Scouting only; fits as a SPACEX_LOUISIANA comparison chapter, not a standalone paper unless Britton says so.
+
+## 2026-12-06 scouting note
+No new standalone idea. Meat observation: the trimmings out-of-quota duty suspension (Sept-Nov 2026) and Brazil's TRQ filling in six days create a documented case of quota policy being reframed as "relief for consumer beef prices." Same fact-vs-narrative thread as 2026-11-29 and 12-03; stimulus candidate for MEAT Study 1. Snippet level only.
