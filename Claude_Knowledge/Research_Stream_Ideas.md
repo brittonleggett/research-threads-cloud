@@ -4565,3 +4565,6 @@ No new standalone idea. CCS observation: the IUC's own docket page shows Summit'
 
 ## 2026-12-06 scouting note
 No new standalone idea. Meat observation: the trimmings out-of-quota duty suspension (Sept-Nov 2026) and Brazil's TRQ filling in six days create a documented case of quota policy being reframed as "relief for consumer beef prices." Same fact-vs-narrative thread as 2026-11-29 and 12-03; stimulus candidate for MEAT Study 1. Snippet level only.
+
+## 2026-12-07 scouting note
+**Idea: Voice exclusion and regulator-appointee conflict claims as a legitimacy driver in CCS pipeline fights (Iowa IUC).** Gap: CCS opposition work centers on eminent domain and property rights; the Iowa record shows a second channel, procedural exclusion (landowners near the route denied intervention for lacking property in affected counties) and objections to a former legislator joining the commission. Tractable soon: IUC dockets, hearing notices (Ida Feb 23 2027, Floyd Mar 23 2027) and Iowa Capital Dispatch coverage are public. Method: AI-assisted thematic coding of docket filings and coverage for procedural-legitimacy claims, human Phase 3; compare with the Louisiana PSC idea (2026-12-04) as a cross-industry procedural-legitimacy pair. Venue: Energy Research & Social Science or Business & Society. Evidence level: one outlet, article-level read. Scouting only.
