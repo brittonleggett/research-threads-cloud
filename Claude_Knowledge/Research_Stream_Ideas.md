@@ -4568,3 +4568,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 
 ## 2026-12-07 scouting note
 **Idea: Voice exclusion and regulator-appointee conflict claims as a legitimacy driver in CCS pipeline fights (Iowa IUC).** Gap: CCS opposition work centers on eminent domain and property rights; the Iowa record shows a second channel, procedural exclusion (landowners near the route denied intervention for lacking property in affected counties) and objections to a former legislator joining the commission. Tractable soon: IUC dockets, hearing notices (Ida Feb 23 2027, Floyd Mar 23 2027) and Iowa Capital Dispatch coverage are public. Method: AI-assisted thematic coding of docket filings and coverage for procedural-legitimacy claims, human Phase 3; compare with the Louisiana PSC idea (2026-12-04) as a cross-industry procedural-legitimacy pair. Venue: Energy Research & Social Science or Business & Society. Evidence level: one outlet, article-level read. Scouting only.
+
+## 2026-12-09 — Regulatory fast-tracking and public-comment foreclosure (Louisiana PSC)
+- **Gap/question:** When a utility commission fast-tracks a mega-load application (LPSC "Lightning Directive," April 2026, 4-1) without public notice, how do opponents reframe the fight (procedural legitimacy vs. substantive harm), and does that shift the framing in coverage?
+- **Why tractable:** Live case with dated primary documents (docket, injunction motion Dec 2026); vote outcome pending, so a before/after design is possible. Builds on the Data Center corpus (Hyperion).
+- **Method sketch:** Small AI-assisted thematic analysis of docket filings, intervenor comments and local coverage; code procedural-justice vs. cost vs. environmental frames; compare pre/post injunction.
+- **Venue:** Public Administration Review or Utilities Policy; possibly a section of the Data Center paper instead. Scouting only; flagged for Britton to decide. (Facts above are search-level, not verified.)
