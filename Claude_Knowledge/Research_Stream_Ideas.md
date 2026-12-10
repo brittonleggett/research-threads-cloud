@@ -4574,3 +4574,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable:** Live case with dated primary documents (docket, injunction motion Dec 2026); vote outcome pending, so a before/after design is possible. Builds on the Data Center corpus (Hyperion).
 - **Method sketch:** Small AI-assisted thematic analysis of docket filings, intervenor comments and local coverage; code procedural-justice vs. cost vs. environmental frames; compare pre/post injunction.
 - **Venue:** Public Administration Review or Utilities Policy; possibly a section of the Data Center paper instead. Scouting only; flagged for Britton to decide. (Facts above are search-level, not verified.)
+
+## 2026-12-10 — Blame attribution when tariff refunds are litigated (tariff paper spin-off)
+- **Gap/question:** Section 122 and IEEPA rulings plus retailer surcharge-refund suits create a situation where consumers who paid itemized tariff surcharges may learn the tariffs were unlawful. Who do consumers blame, and do they expect refunds from the retailer or the government? Pass-through studies (NY Fed ~26%, Cavallo ~20%, snippet-level) measure prices, not blame.
+- **Why tractable:** Builds on the Tariff Study 2 instrument (blame/locus items, optional Block 4b); refund-suit coverage is dated and public.
+- **Method sketch:** Add a ruling-awareness condition to a vignette experiment (PLS-SEM chain: itemization -> attributed responsibility -> fairness -> trust/purchase intent); optional AI-assisted thematic analysis of retailer refund statements.
+- **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs. Scouting only; Britton to greenlight.
