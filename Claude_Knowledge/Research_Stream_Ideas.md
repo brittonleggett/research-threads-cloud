@@ -4580,3 +4580,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable:** Builds on the Tariff Study 2 instrument (blame/locus items, optional Block 4b); refund-suit coverage is dated and public.
 - **Method sketch:** Add a ruling-awareness condition to a vignette experiment (PLS-SEM chain: itemization -> attributed responsibility -> fairness -> trust/purchase intent); optional AI-assisted thematic analysis of retailer refund statements.
 - **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs. Scouting only; Britton to greenlight.
+
+## 2026-12-11 — "Affordability" proclamations as price-relief framing vs. what the text does (beef TRQ)
+- **Gap/question:** Proclamation 11059 is titled "Further Ensuring Affordable Beef for the American Consumer," yet the primary text only adds 300,000 mt of in-quota trimmings for "other countries" with rates unchanged, and trade press called it a "duty suspension." How do consumers and media read the gap between affordability framing and a narrow technical quota change, and does it shift blame toward packers or importers?
+- **Why tractable:** Primary text read tonight (FR Doc 2026-17842), dated tranches, plus the earlier Feb 2026 proclamation form a small public-record corpus; links to Meat Study 1 (fact-vs-narrative) and Tariff Study 2 (blame attribution).
+- **Method sketch:** Small AI-assisted thematic comparison of White House fact sheets vs. proclamation text vs. trade-press descriptions (code mischaracterizations), human Phase 3; optional vignette experiment later.
+- **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs. Scouting only; Britton to greenlight. Louisiana scouting search tonight (AI-disclosure bills; Entergy/Meta) found only search-level material overlapping existing Data Center ideas, so no separate entry.
