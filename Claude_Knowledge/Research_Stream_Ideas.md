@@ -4592,3 +4592,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable:** Dated, public primary documents now read (IUC litigation updates, minutes); a long timeline with discrete events allows a before/after-event design inside the existing CCS corpus.
 - **Method sketch:** AI-assisted thematic analysis of local coverage and filings segmented by event window (2024 order, remand, June 2026 order, 2027 hearings); human Phase 3.
 - **Venue:** Energy Policy or Review of Policy Research; or fold into the CCS paper as a temporal moderator. Scouting only; Britton to decide. (Scouting based on documents opened tonight; no new web search run.)
+
+## 2026-12-13 — Practitioner blame polls vs. experimental blame attribution for tariffs
+- **Gap:** Public polls (Harvard CAPS/Harris 2025; Omnisend) report who consumers blame for price rises, but with single items, no price-presentation manipulation, and no tariff-specific wording. Experimental evidence on whether itemized tariff surcharges shift blame is thin (Columbia grant study still unlocated).
+- **Why tractable:** Fits the Tariff Study 2 instrument; needs only a short review plus a poll-vs-experiment comparison.
+- **Method sketch:** Systematic scan of poll items on blame, coded by target (government/company/foreign), then a short SEM-compatible scale mapped to Study 2's locus items.
+- **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs (research note). Scouting only; web-search-level evidence.
