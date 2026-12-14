@@ -4598,3 +4598,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable:** Fits the Tariff Study 2 instrument; needs only a short review plus a poll-vs-experiment comparison.
 - **Method sketch:** Systematic scan of poll items on blame, coded by target (government/company/foreign), then a short SEM-compatible scale mapped to Study 2's locus items.
 - **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs (research note). Scouting only; web-search-level evidence.
+
+## 2026-12-14 — Advisory referenda as a legitimacy-test for surveillance tech (follow-through gap)
+- **Gap:** Non-binding local ballot measures on surveillance tech (League City TX Prop A, Nov 2026, ~54% against Flock ALPRs) are treated as outcomes, but whether governments actually follow through (removal, contract exit, data purge) is undocumented. Vendor contracts with remaining terms create an exit-cost wedge between vote and action.
+- **Why tractable soon:** Public-record corpus (resolutions, canvass, minutes); a small set of cases already in the Flock corpus; follow-through can be tracked prospectively.
+- **Method sketch:** Case-survey of 8-15 advisory votes/pre-commitment resolutions; code commitment type, exit mechanism, time-to-removal, cost; light thematic analysis of council rationale.
+- **Venue:** Government Information Quarterly or Public Administration Review (research note). Scouting only; article-level evidence.
