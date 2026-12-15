@@ -4604,3 +4604,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** Public-record corpus (resolutions, canvass, minutes); a small set of cases already in the Flock corpus; follow-through can be tracked prospectively.
 - **Method sketch:** Case-survey of 8-15 advisory votes/pre-commitment resolutions; code commitment type, exit mechanism, time-to-removal, cost; light thematic analysis of council rationale.
 - **Venue:** Government Information Quarterly or Public Administration Review (research note). Scouting only; article-level evidence.
+
+## 2026-12-15 — Procedural legitimacy in megaproject siting: secrecy, code names and PILOT deals (Starbase Louisiana)
+- **Gap:** Siting-opposition work focuses on benefit and harm claims; less on how secrecy (NDAs, code name "Project Osprey," unlisted agenda items, a sub-30-minute approval of a ~$23.8B tax exemption) shapes legitimacy judgments. Louisiana now has a live open-meetings suit, a coastal permit info request, and an access-closure injunction.
+- **Why tractable soon:** Public filings and local news are dated and growing; overlaps Data Center NDAs and PILOT deals, so a cross-industry comparison (aerospace vs data centers) is possible.
+- **Method sketch:** AI-assisted thematic analysis of news and filings coded for procedural-justice frames; later vignette on disclosure timing (PLS-SEM: procedural fairness -> trust -> support).
+- **Venue:** Journal of Public Policy & Marketing, Business & Society, or Energy Research & Social Science. Scouting only; Britton to decide whether this becomes a third frame in the SpaceX paper.
