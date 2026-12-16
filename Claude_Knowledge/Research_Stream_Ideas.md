@@ -4610,3 +4610,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** Public filings and local news are dated and growing; overlaps Data Center NDAs and PILOT deals, so a cross-industry comparison (aerospace vs data centers) is possible.
 - **Method sketch:** AI-assisted thematic analysis of news and filings coded for procedural-justice frames; later vignette on disclosure timing (PLS-SEM: procedural fairness -> trust -> support).
 - **Venue:** Journal of Public Policy & Marketing, Business & Society, or Energy Research & Social Science. Scouting only; Britton to decide whether this becomes a third frame in the SpaceX paper.
+
+## 2026-12-16 — Cost-shifting statutes and data-center ratepayer protection claims
+- **Gap:** Utility commissions approve gas build-outs for data centers on contract-based "Meta pays" claims; a new federal law (reported signed Dec 3, 2026) is being cited to limit cost shifting. Little work compares how ratepayer-protection claims are framed by utilities, hyperscalers and advocates, and how the framing sells or fails with the public.
+- **Why tractable soon:** Dockets (Louisiana U-37882 and similar), press releases and news are public and dated; the Louisiana vote is happening now.
+- **Method sketch:** AI-assisted thematic analysis of utility/advocate filings and coverage for cost-allocation claims, then a vignette on claim specificity (e.g., "$100/customer" vs. "contract covers costs") with trust as mediator.
+- **Venue:** Journal of Public Policy & Marketing or Energy Research & Social Science. Scouting only; article-level evidence, statute not yet read.
