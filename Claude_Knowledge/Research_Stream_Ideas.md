@@ -4616,3 +4616,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** Dockets (Louisiana U-37882 and similar), press releases and news are public and dated; the Louisiana vote is happening now.
 - **Method sketch:** AI-assisted thematic analysis of utility/advocate filings and coverage for cost-allocation claims, then a vignette on claim specificity (e.g., "$100/customer" vs. "contract covers costs") with trust as mediator.
 - **Venue:** Journal of Public Policy & Marketing or Energy Research & Social Science. Scouting only; article-level evidence, statute not yet read.
+
+## 2026-12-17 — Retailers' own tariff-attribution statements as evidence in refund litigation
+- **Gap:** Consumer refund class actions (>80 suits per a June 2026 law-firm alert) rest heavily on retailers' public statements that prices were raised because of tariffs. No one appears to have coded how specific and how blame-directed those statements were, or whether specificity predicts being sued or consumer distrust.
+- **Why tractable soon:** Earnings-call and press statements are public and dated; complaints quote them. Extends the existing Tariff Study 1 corpus logic.
+- **Method sketch:** Collect statements quoted in complaints (public dockets), AI-assisted thematic coding for specificity and blame target; human Phase 3. Link to Study 2 specificity manipulation.
+- **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs. Scouting only; Britton to greenlight. Evidence is law-firm summaries only; complaints not yet read.
