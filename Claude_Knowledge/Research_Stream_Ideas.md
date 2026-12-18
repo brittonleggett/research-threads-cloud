@@ -4622,3 +4622,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** Earnings-call and press statements are public and dated; complaints quote them. Extends the existing Tariff Study 1 corpus logic.
 - **Method sketch:** Collect statements quoted in complaints (public dockets), AI-assisted thematic coding for specificity and blame target; human Phase 3. Link to Study 2 specificity manipulation.
 - **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs. Scouting only; Britton to greenlight. Evidence is law-firm summaries only; complaints not yet read.
+
+## 2026-12-18 — Beef COOL reinstatement as a pre/post disclosure natural experiment
+- **Gap:** If the farm-bill compromise (House-passed 376-43, Dec 11) is enacted, USDA has ~1 year to write retail origin-label rules for imported beef. Little current evidence exists on how consumers use origin labels on beef once a mandate returns (the 2009-2015 MCOOL era predates today's import and price environment), or how packers/retailers frame the labels publicly.
+- **Why tractable soon:** The rulemaking will generate a dated public record (proposed rule, comments, trade-group statements) from day one; baseline pre-rule framing is collectable now.
+- **Method sketch:** AI-assisted thematic analysis of rulemaking comments and press framing (cost vs transparency); a vignette on label specificity (single country vs all-countries ground beef) with perceived fairness/trust as mediators (PLS-SEM).
+- **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs. Scouting only; overlaps the Meat paper's COO-disclosure angle, so Britton decides whether it is a Study 2 manipulation there or a separate paper. Bill mechanism rests on trade press, enrolled text unread.
