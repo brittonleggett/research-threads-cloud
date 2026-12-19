@@ -4628,3 +4628,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** The rulemaking will generate a dated public record (proposed rule, comments, trade-group statements) from day one; baseline pre-rule framing is collectable now.
 - **Method sketch:** AI-assisted thematic analysis of rulemaking comments and press framing (cost vs transparency); a vignette on label specificity (single country vs all-countries ground beef) with perceived fairness/trust as mediators (PLS-SEM).
 - **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Affairs. Scouting only; overlaps the Meat paper's COO-disclosure angle, so Britton decides whether it is a Study 2 manipulation there or a separate paper. Bill mechanism rests on trade press, enrolled text unread.
+
+## 2026-12-19 — "Hold" vs "information request": how regulators' wording of permit delays shapes legitimacy perceptions
+- **Gap:** In late Nov 2026 coverage said Louisiana "halted" SpaceX's coastal permit review; the state replied it only asked for more information. Little work tests how a regulator's procedural-status wording (halted / paused / under review) changes public trust in both the regulator and the applicant.
+- **Why tractable soon:** Both framings are public, dated, and attributable (news, agency statements); the permit decision is still pending, so framing can be tracked forward.
+- **Method sketch:** Thematic coding of coverage and agency/company statements for status framing; a vignette study varying the status wording with perceived regulator competence, procedural fairness and trust as mediators (PLS-SEM).
+- **Venue:** Journal of Public Policy & Marketing or Public Administration Review. Scouting only; could fold into SpaceX Study 2 as a manipulation, which is Britton's call. Evidence so far is two news accounts.
