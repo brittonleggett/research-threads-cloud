@@ -4634,3 +4634,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** Both framings are public, dated, and attributable (news, agency statements); the permit decision is still pending, so framing can be tracked forward.
 - **Method sketch:** Thematic coding of coverage and agency/company statements for status framing; a vignette study varying the status wording with perceived regulator competence, procedural fairness and trust as mediators (PLS-SEM).
 - **Venue:** Journal of Public Policy & Marketing or Public Administration Review. Scouting only; could fold into SpaceX Study 2 as a manipulation, which is Britton's call. Evidence so far is two news accounts.
+
+## 2026-12-20 — "Covered, not removed": symbolic compliance in surveillance-camera terminations
+- **Gap:** Cancellation votes are counted as outcomes, but several cities (Excelsior Springs MO, League City TX) covered cameras with bags while vendor-owned hardware stayed up, and later reporting says infrared still records. Little work separates vote, funding exit, and physical/data cessation.
+- **Why tractable soon:** Dated council actions, vendor-ownership terms and follow-up coverage are public; Scottsdale's June 30 2027 exit gives a forward-trackable case.
+- **Method sketch:** Build a vote→funding→removal→data-purge timeline per city from the Flock corpus; code officials' and press framing of "ended"; a vignette varying whether termination is announced as a vote or as verified removal (trust in government).
+- **Venue:** Government Information Quarterly or Public Administration Review. Scouting only; evidence is local news, partly search level.
