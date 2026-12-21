@@ -4640,3 +4640,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** Dated council actions, vendor-ownership terms and follow-up coverage are public; Scottsdale's June 30 2027 exit gives a forward-trackable case.
 - **Method sketch:** Build a vote→funding→removal→data-purge timeline per city from the Flock corpus; code officials' and press framing of "ended"; a vignette varying whether termination is announced as a vote or as verified removal (trust in government).
 - **Venue:** Government Information Quarterly or Public Administration Review. Scouting only; evidence is local news, partly search level.
+
+## 2026-12-21 — "No refund yet": ripeness arguments and consumer perceptions of tariff pass-through fairness
+- **Gap:** Retailers publicly attributed price rises to tariffs; consumer suits (e.g. Stockov v. Costco, N.D. Ill.) now argue retailers should pass refunds on, and Costco's defense turned on whether it had received refunds. Little work asks whether consumers judge a retailer's "we raised prices for tariffs" statement differently once refunds exist.
+- **Why tractable soon:** Dated public filings and retailer statements; rulings on the first motions to dismiss should arrive soon.
+- **Method sketch:** Thematic coding of retailer tariff-attribution statements and complaint language; vignette varying whether the retailer discloses refund receipt and plans (perceived fairness, trust as mediators; PLS-SEM).
+- **Venue:** Journal of Consumer Affairs or Journal of Public Policy & Marketing. Scouting only; could fold into Tariff Study 2, Britton's call. Case details are search-level only.
