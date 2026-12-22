@@ -4646,3 +4646,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** Dated public filings and retailer statements; rulings on the first motions to dismiss should arrive soon.
 - **Method sketch:** Thematic coding of retailer tariff-attribution statements and complaint language; vignette varying whether the retailer discloses refund receipt and plans (perceived fairness, trust as mediators; PLS-SEM).
 - **Venue:** Journal of Consumer Affairs or Journal of Public Policy & Marketing. Scouting only; could fold into Tariff Study 2, Britton's call. Case details are search-level only.
+
+## 2026-12-22 — Partial origin labels and the "implied domestic" inference
+- **Gap:** The beef COOL text passed by Congress (H.R. 11270 Sec. 12625, not yet signed) labels only some imported-linked beef; beef from imported cattle slaughtered in the US gets no foreign label. Do shoppers infer that unlabeled beef is US beef? The "implied truth effect" (Pennycook et al., 2020, Management Science) shows a parallel pattern for news warnings; one search found no origin-labeling test (not a literature review).
+- **Why tractable soon:** The statute text is public, rules are due within a year of signing, and the experiment needs no corpus.
+- **Method sketch:** Between-subjects shelf vignette: no labels vs. some packs labeled foreign vs. partial labels plus a coverage disclosure. Measures: inferred US origin, willingness to pay, perceived transparency, trust (PLS-SEM, with prior COOL knowledge as moderator).
+- **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Research (stretch). Could be Meat Study 2; that is Britton's call.

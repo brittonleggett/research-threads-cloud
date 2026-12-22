@@ -146,3 +146,6 @@ labeled "Product of USA." This is the specific gap the 2024 rule targeted.
    Product Labeling," found in search but not fetched this pass) — may
    supersede/extend RS22955 and could cover post-2024 developments RS22955
    predates.
+
+## Addendum 2026-12-22
+House (Dec 11) and Senate (Dec 18) passed H.R. 11270; Sec. 12625 directs USDA to reinstate mandatory COOL for foreign beef by rule within 1 year of enactment. Signature pending as of this date. Details: `2026-12-22-farm-bill-enrolled-cool-text-read.md`.

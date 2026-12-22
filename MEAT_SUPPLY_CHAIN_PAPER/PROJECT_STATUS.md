@@ -1,5 +1,7 @@
 # Project Status — Meat Supply Chain Paper
 
+**2026-12-22 update:** Congress passed H.R. 11270 (farm bill) with beef COOL for foreign beef; not yet signed as of tonight. Enrolled text read: coverage is partial (only cattle not born, raised or slaughtered in the US, plus a Mexico/Canada slaughter rule); USDA rules due within 1 year of enactment. See `NOTES/2026-12-22-farm-bill-enrolled-cool-text-read.md`. Older text below is not updated.
+
 Last updated: 2026-09-28 (thirteenth research session — followed up on the twelfth session's own
 recommendation to cross-check other beef/pork defendants' filings for untracked CIIPP-class settlements;
 found real new detail (Cargill's $32.5M specific share of the already-tracked $87.5M beef Consumer IPP
