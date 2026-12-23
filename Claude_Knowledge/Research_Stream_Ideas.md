@@ -4652,3 +4652,9 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** The statute text is public, rules are due within a year of signing, and the experiment needs no corpus.
 - **Method sketch:** Between-subjects shelf vignette: no labels vs. some packs labeled foreign vs. partial labels plus a coverage disclosure. Measures: inferred US origin, willingness to pay, perceived transparency, trust (PLS-SEM, with prior COOL knowledge as moderator).
 - **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Research (stretch). Could be Meat Study 2; that is Britton's call.
+
+## 2026-12-23 — "Right quote, wrong year": context errors in AI-assisted qualitative corpora
+- **Gap/question:** Quote verification checks that words match a source. Does it miss wrong dates, wrong direction of meaning, and wrong speaker context? Tonight's Tariff audit found several date errors and one reversed claim after repeated verification passes. One search found general provenance and verification work, nothing specific to misdating (not a literature review).
+- **Why tractable soon:** The project's notes and git history already record each verification pass and what it missed. No human-subjects data.
+- **Method sketch:** Error taxonomy (quote, speaker, date, meaning, source type); code the errors in one or more AI-assisted corpora; test a field-level checklist against quote-only checking with a second human auditor.
+- **Venue:** International Journal of Qualitative Methods or The Qualitative Report. A methods note, not a flagship paper. Would mean disclosing errors from your own project: your call.

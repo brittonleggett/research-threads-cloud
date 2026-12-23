@@ -1,0 +1,9 @@
+https://kpmg.com/us/en/media/news/kpmg-2026-tariff-survey.html # background statistic
+https://www.cnbc.com/2026/06/30/nike-nke-q4-2026-earnings.html # verification of an artifact already in the Study 1 corpus
+https://www.axios.com/2025/08/21/walmart-prices-trump-tariffs-impact-rollbacks # verification of an artifact already in the Study 1 corpus
+https://www.supplychaindive.com/news/birkenstock-2026-margin-hit-tariffs-bite/809309/ # verification of an artifact already in the Study 1 corpus
+https://www.bannersolutions.com/news/2026-manufacturer-price-changes # verification of an artifact already in the Study 1 corpus
+https://www.carscoops.com/2025/12/bmw-increasing-prices-by-up-to-1500-in-2026/ # verification of an artifact already in the Study 1 corpus
+https://www.fool.com/earnings/call-transcripts/2026/05/21/williams-sonoma-wsm-q1-2026-earnings-transcript/ # verification of an artifact already in the Study 1 corpus
+https://www.fool.com/earnings/call-transcripts/2026/01/28/lennox-lii-q4-2025-earnings-call-transcript/ # verification of an artifact already in the Study 1 corpus
+https://www.supplychaindive.com/news/la-z-boy-volumes-remain-steady-tariff-driven-price-hike/806496/ # verification of an artifact already in the Study 1 corpus
