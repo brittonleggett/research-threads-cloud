@@ -4658,3 +4658,10 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Why tractable soon:** The project's notes and git history already record each verification pass and what it missed. No human-subjects data.
 - **Method sketch:** Error taxonomy (quote, speaker, date, meaning, source type); code the errors in one or more AI-assisted corpora; test a field-level checklist against quote-only checking with a second human auditor.
 - **Venue:** International Journal of Qualitative Methods or The Qualitative Report. A methods note, not a flagship paper. Would mean disclosing errors from your own project: your call.
+
+## 2026-12-24 — Giving tariff refunds back as price cuts: does the form of restitution matter?
+- **Gap:** Walmart said it would use its tariff refunds (up to $2.9B) to lower prices, not to repay past buyers (Fortune, 2026-08-20). Do shoppers judge general price cuts as fair restitution compared with direct refunds or no action? One general web search found news and lawsuits, no study (not a literature review). Differs from the 12-21 idea (whether refunds exist): this is what form giving them back takes.
+- **Why tractable soon:** Retailer statements are public and dated; the experiment needs no new corpus and reuses Tariff Study 2's fairness and trust scales.
+- **Method sketch:** Vignette, 3 cells (direct refund, price cuts, keep it) x whether the firm had blamed tariffs earlier; perceived fairness and trust as mediators (PLS-SEM). Ties to the word-vs-deed question in H3.
+- **Venue:** Journal of Public Policy & Marketing or Journal of Business Research. Scouting only; Britton's call.
+- **Source:** https://fortune.com/2026/08/20/walmart-tariff-refunds-prices/
