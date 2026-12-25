@@ -7,3 +7,6 @@ https://www.carscoops.com/2025/12/bmw-increasing-prices-by-up-to-1500-in-2026/ #
 https://www.fool.com/earnings/call-transcripts/2026/05/21/williams-sonoma-wsm-q1-2026-earnings-transcript/ # verification of an artifact already in the Study 1 corpus
 https://www.fool.com/earnings/call-transcripts/2026/01/28/lennox-lii-q4-2025-earnings-call-transcript/ # verification of an artifact already in the Study 1 corpus
 https://www.supplychaindive.com/news/la-z-boy-volumes-remain-steady-tariff-driven-price-hike/806496/ # verification of an artifact already in the Study 1 corpus
+https://www.jalopnik.com/1884135/bmw-tells-dealers-to-raise-prices-starting-july-1/ # background: July 2025 BMW bulletin boilerplate
+https://www.digitalcommerce360.com/2026/05/19/home-depot-cost-changes-tariffs-oil-prices/ # already logged source
+https://qz.com/ikea-raising-prices-tariffs-trump-retail # already a corpus #8 source

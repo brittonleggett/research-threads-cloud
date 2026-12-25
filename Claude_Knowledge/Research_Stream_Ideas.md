@@ -4665,3 +4665,16 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Method sketch:** Vignette, 3 cells (direct refund, price cuts, keep it) x whether the firm had blamed tariffs earlier; perceived fairness and trust as mediators (PLS-SEM). Ties to the word-vs-deed question in H3.
 - **Venue:** Journal of Public Policy & Marketing or Journal of Business Research. Scouting only; Britton's call.
 - **Source:** https://fortune.com/2026/08/20/walmart-tariff-refunds-prices/
+
+## 2026-12-25 — "In line with past communications": how firms' cause-silent price notices read to customers
+- **Gap/question:** BMW used the same sentence, naming no cause, in its mid-2025 and Jan 2026 price
+  bulletins while other firms named tariffs. Does appealing to routine ("as before") soften fairness
+  judgments compared with silence or a named cause, and does it backfire if a cause is revealed
+  later? I did not search the literature; partitioned-pricing and price-explanation work may
+  already cover part of it.
+- **Why tractable soon:** Dated public bulletins and notices (auto, building hardware) and reuse of
+  Tariff Study 2's fairness, opportunism and trust measures.
+- **Method sketch:** 3 (no explanation / routine appeal / tariff attribution) x 2 (later disclosure:
+  yes/no) vignette; inferred motive and fairness as mediators (PLS-SEM).
+- **Venue:** Journal of Product & Brand Management or Journal of Business Research. Could instead be
+  an added cell in Tariff Study 2; that is your call.
