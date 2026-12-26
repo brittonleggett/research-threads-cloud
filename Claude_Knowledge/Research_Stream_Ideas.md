@@ -4678,3 +4678,16 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
   yes/no) vignette; inferred motive and fairness as mediators (PLS-SEM).
 - **Venue:** Journal of Product & Brand Management or Journal of Business Research. Could instead be
   an added cell in Tariff Study 2; that is your call.
+
+## 2026-12-26 — "Who can say yes for you?": majority-consent rules and fairness of CO2 storage
+- **Gap/question:** North Dakota lets storage proceed once 60% of pore-space owners consent, with payment set by
+  regulators (now before its Supreme Court). Do people judge that differently by consent threshold and by who sets
+  payment (agency vs. jury vs. negotiation)? I did not search the literature; compulsory pooling and procedural
+  justice work may cover part of it.
+- **Why tractable soon:** Public statute and a pending ruling; experiment needs no corpus. Louisiana has a parallel
+  eminent-domain suit over carbon capture.
+- **Method sketch:** 3 (threshold: unanimous / 60% / agency decides) x 2 (payment set by jury / regulator) vignette;
+  procedural fairness and trust as mediators, land ownership as moderator (PLS-SEM).
+- **Venue:** Energy Research & Social Science or Journal of Public Policy & Marketing. Could instead be a CCS Study 2
+  factor; that is your call.
+- **Source:** https://northdakotamonitor.com/2026/11/30/co2-storage-will-be-decided-by-north-dakota-supreme-court/ (search summary only)
