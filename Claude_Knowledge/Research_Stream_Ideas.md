@@ -4691,3 +4691,15 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Venue:** Energy Research & Social Science or Journal of Public Policy & Marketing. Could instead be a CCS Study 2
   factor; that is your call.
 - **Source:** https://northdakotamonitor.com/2026/11/30/co2-storage-will-be-decided-by-north-dakota-supreme-court/ (search summary only)
+
+## 2026-12-27 — "No project here, but no thanks": rules passed before any data center is proposed
+- **Gap/question:** New Orleans, St. Charles Parish and Ascension Parish each acted on data centers while
+  reports said no project was proposed. What drives pre-emptive restriction compared with opposition to a
+  named project (contagion from nearby cases, state preemption timing)? I did not search the literature;
+  policy diffusion and anticipatory land-use work likely covers part of it.
+- **Why tractable soon:** The Data Center corpus already logs dates and places; add one "project pending
+  at time of action" field.
+- **Method sketch:** Code local actions as anticipatory or reactive; compare stated reasons thematically;
+  later, event-history analysis of adoption by neighboring localities.
+- **Venue:** Journal of Public Policy & Marketing or State and Local Government Review. Could be a
+  moderator inside the Data Center paper instead; your call. Sources are in DATA_CENTER leads L181, L211-L213.

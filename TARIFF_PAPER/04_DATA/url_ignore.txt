@@ -10,3 +10,5 @@ https://www.supplychaindive.com/news/la-z-boy-volumes-remain-steady-tariff-drive
 https://www.jalopnik.com/1884135/bmw-tells-dealers-to-raise-prices-starting-july-1/ # background: July 2025 BMW bulletin boilerplate
 https://www.digitalcommerce360.com/2026/05/19/home-depot-cost-changes-tariffs-oil-prices/ # already logged source
 https://qz.com/ikea-raising-prices-tariffs-trump-retail # already a corpus #8 source
+https://doi.org/10.1093/jcr/ucaf045 # literature
+https://marketing-bulletin.massey.ac.nz/marketing_bulletin_articles.html # literature lookup
