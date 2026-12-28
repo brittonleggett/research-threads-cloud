@@ -1,11 +1,11 @@
 # Pending items. Do NOT recheck before next_check. Created 2026-10-04 by Claude.
 item,next_check,note
-Lansing MI: does Mayor Schor/LPD actually cancel Flock contracts,2026-10-18,Resolution is non-binding
-Monroe OH: referendum petition (30 days from ~09-22) and physical camera removal,2026-10-23,Window ends ~10-22
+Lansing MI: does Mayor Schor/LPD actually cancel Flock contracts,CLOSED,DONE 2026-12-28: merged into Lansing hearing row
+Monroe OH: referendum petition (30 days from ~09-22) and physical camera removal,CLOSED,DONE 2026-12-28: merged into Monroe referendum row
 Denver: current Flock/Axon contract status,2026-10-18,Fetch Axios 2026-03-11 and newer
 Renton WA: contract expiry decision,2026-11-02,Existing agreement expires Nov 2026
-Newburgh NY / Liberty Hill TX: second-source corroboration,2026-10-18,Single-outlet each
-Marin County CA: sheriff response to EFF/ACLU demand,2026-10-25,
+Newburgh NY / Liberty Hill TX: second-source corroboration,CLOSED,DONE 2026-12-28: Newburgh confirmed (F093); Liberty Hill has CBS Austin and Fox 7 coverage in search
+Marin County CA: sheriff response to EFF/ACLU demand,CLOSED,DONE 2026-12-28: see F088
 Kyle TX: RESOLVED 2026-10-23 (fetch Hoodline/local source for vote date and the 2027 ballot measure details),2026-12-31,403 on first fetch; superseded by F008 correction (fetched KUT + Community Impact)
 Santa Barbara: confirm council vote date/count via a non-student source,2026-10-24,Aug 23 2026 is a Sunday
 Houston Chronicle Texas Flock vote map: DONE 2026-10-13 (F010-F027). Remaining: spot-verify 3-4 of those via primary/local sources and recheck map for updates after Sept 16,2026-11-02,Map last updated 2026-09-16
@@ -14,35 +14,35 @@ Midland TX: 60-day notice sent and removal (notice ~Oct 13 -> ~Dec 12),2026-12-1
 South Windsor CT: removal within 60 days (~Dec 5) and data purge,2026-12-08,F030
 Kyle TX: RESOLVED 2026-10-23 (verify 4-3 suspend vs cover wording); recheck May ballot language when published,2027-02-01,F033; 4-3 suspend confirmed in both fetched pages; exact ballot language not yet published
 Denver: fetch Colorado Politics 2026-02-24 and confirm Axon award and Flock end date,2026-11-02,F034; search-summary only
-Lansing MI: still no termination reported as of 2026-10-19,2026-11-09,Rechecked 2026-10-19 by search only
+Lansing MI: still no termination reported as of 2026-10-19,2027-01-13,"2026-12-28: City Pulse 12-16, cameras in use; ordinance hearing Jan 11 (F089)"
 Denver: fetch Denver Gazette 2026-09-25 'ditch or switch' and find whether council approved the Axon contract (Mar 18 committee onward),2027-02-15,RESOLVED 2026-10-29 -> F040 (7-6 approval Mar 31); remaining: Axon one-year renewal decision ~Mar 2027
-Newburgh NY: September funding appropriation / any follow-up resolution,2026-11-12,2026-10-29 search: no Newburgh coverage after Aug 2026 (failed cancel vote; Shakur/Martinez/McLymore for); check city council minutes directly
-Marin County: sheriff/county response to EFF-ACLU Oct 1 demand letter; search 2026-10-25 found none,2026-11-08,Search only; sheriff acknowledged nine weeks of unauthorized out-of-state access
+Newburgh NY: September funding appropriation / any follow-up resolution,CLOSED,DONE 2026-12-28: merged into Newburgh removal row
+Marin County: sheriff/county response to EFF-ACLU Oct 1 demand letter; search 2026-10-25 found none,CLOSED,DONE 2026-12-28: see F088
 "Santa Barbara: fetch KEYT/Independent for exact vote date, count and Verkada decision date",2026-11-08,F038
-Monroe OH referendum: verify no filing with Butler County Board of Elections,2026-11-15,F039; window ended ~10-22
+Monroe OH referendum: verify no filing with Butler County Board of Elections,CLOSED,"DONE 2026-12-28: two searches, no filing reported; board records need a human"
 Renton WA: contract renewal/expiry outcome (expires Nov 2026); check council agenda/minutes,2026-11-10,2026-11-01 search: no Nov coverage; F046
-Bastrop TX: Sept 8 termination vote outcome (not found in 2026-11-01 search),2026-11-10,corpus has Bastrop already; confirm outcome
-Lago Vista TX (F017): no corroboration of termination in local search 2026-11-05; check city minutes/Lago Vista Independent,2026-11-19,Map says council ended contract immediately and paid termination fee
+Bastrop TX: Sept 8 termination vote outcome (not found in 2026-11-01 search),CLOSED,DONE 2026-12-28: F090
+Lago Vista TX (F017): no corroboration of termination in local search 2026-11-05; check city minutes/Lago Vista Independent,2027-02-01,"2026-12-28: KXAN read, no date or fee (F092); check council minutes"
 "F047-F052 new multi-state cancellations: read one local article each, get date/count",2026-11-12,Headline-level only
 "Denver: Axon one-year contract (approved 7-6 Mar 31 2026, $150k, 50 cameras, 21-day retention) renewal ~Mar 2027",2027-02-15,Already F040; F034 resolved
 "Remaining Houston-map spot checks (F010,F015,F017,F019,F022,F025)",2026-11-19,4 of 18 verified
 Santa Barbara: did council hold the formal vote on delaying Verkada contract? (check council agendas),2026-11-22,Independent 8/26: no vote Aug 25; staff to return
-Marin sheriff written reply to EFF/ACLU Oct 1 letter / PRA response,2026-11-22,Search 2026-11-08: none found
+Marin sheriff written reply to EFF/ACLU Oct 1 letter / PRA response,CLOSED,DONE 2026-12-28: see F088
 Renton WA: confirm non-renewal via council agenda/minutes and whether council acts,2026-12-02,F055; 2026-11-18 search only
-Bastrop TX: fetch KBTX article to confirm R-2026-134 and removal date,2026-12-02,F056
-Coralville IA: fetch Little Village/IPR for camera count and removal confirmation,2026-12-02,F058
-Newburgh NY: confirm cameras actually off after 14-day grace; no Nov coverage 2026-11-18,2026-12-15,Check Mid Hudson News/minutes
+Bastrop TX: fetch KBTX article to confirm R-2026-134 and removal date,CLOSED,DONE 2026-12-28: F090
+Coralville IA: fetch Little Village/IPR for camera count and removal confirmation,CLOSED,DONE 2026-12-28: F094
+Newburgh NY: confirm cameras actually off after 14-day grace; no Nov coverage 2026-11-18,2027-03-01,2026-12-28: no December coverage; physical removal still unconfirmed
 Englewood CO: find local source (Denver Gazette/Englewood Herald) for vote date and tally; Axon outcome (F059),2027-03-01,Axios blocked | DONE 2026-12-26: Sept 8 date (F085)
-Cleveland OH: full-council outcome on Flock renewal after June 18 committee vote (F060),2026-12-05,Search only
+Cleveland OH: full-council outcome on Flock renewal after June 18 committee vote (F060),CLOSED,DONE 2026-12-28: F084
 Excelsior Springs MO: date/count of vote (F061),2026-12-05,Fetch KSHB
-Marin sheriff: still no reply to EFF/ACLU Oct 1 letter found 2026-11-24; sheriff says waiting on Flock explanation,2026-12-10,Search only
+Marin sheriff: still no reply to EFF/ACLU Oct 1 letter found 2026-11-24; sheriff says waiting on Flock explanation,2027-03-01,2026-12-28: bids being sought (F088); check for vendor choice
 Remaining Houston-map spot checks (F010 F015 F017 F019 F022 F025) not done 2026-11-24,2026-12-10,Deferred again
-Cleveland OH: late-Dec Flock vendor decision (F065); check council agenda,2027-01-12,"Six-month extension ends late Dec | DONE 2026-12-26: Axon 9-6 on Dec 7 (F084); remaining: retention period, Jan 1 changeover"
-Bastrop TX: council minutes for R-2026-134 vote date/tally (F068),2026-12-20,Article lacked them
+Cleveland OH: late-Dec Flock vendor decision (F065); check council agenda,2027-01-05,2026-12-28: Flock ends Dec 31; Axon off pending commission policy (F087)
+Bastrop TX: council minutes for R-2026-134 vote date/tally (F068),CLOSED,DONE 2026-12-28: F090; numeric tally still not published
 Excelsior Springs MO: vote date and termination completion (F066),2026-12-15,30-day directive
 Scottsdale AZ decision (F074),2026-12-20,Pending per Oct 8 Axios
 South Windsor CT: search 2026-12-08 found no removal report; fetch ctmirror 2026-10-09 (ct-flock-cameras-south-windsor-milford) and check town minutes,2026-12-22,F030
-Cleveland OH: six-month extension ends late Dec 2026; new vendor or renewal decision,2027-01-12,F077 | DONE 2026-12-26: see F084
+Cleveland OH: six-month extension ends late Dec 2026; new vendor or renewal decision,CLOSED,DONE 2026-12-28: merged into late-Dec row
 Renton WA: fetch govtech/KUOW to confirm lapse and any council follow-up,2027-01-05,F076
 League City TX: Nov 17 canvass result, removal completion, Flock termination agreement (F064/F079); check council agendas/minutes,2027-01-04,Articles read 2026-12-14; none cover post-Nov 17
 Scottsdale AZ: Dec 1 ordinance text and replacement-vendor/RFP news (F081); Excelsior Springs: Flock retrieval of cameras (F082); Midland: removal confirmation (F083),2027-01-12,Added 2026-12-20; Midland Dec 14 and Scottsdale Dec 20 items closed

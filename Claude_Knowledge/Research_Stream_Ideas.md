@@ -4703,3 +4703,13 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
   later, event-history analysis of adoption by neighboring localities.
 - **Venue:** Journal of Public Policy & Marketing or State and Local Government Review. Could be a
   moderator inside the Data Center paper instead; your call. Sources are in DATA_CENTER leads L181, L211-L213.
+
+## 2026-12-28 — "Same camera, new vendor": does switching suppliers settle public objections?
+- **Gap/question:** Cleveland voted to replace Flock with Axon, and Marin is seeking new bids. Do residents treat a vendor
+  switch as answering privacy concerns, or as cosmetic? One general web search found license-plate-reader trust surveys
+  but no test of vendor switching (not a literature review).
+- **Why tractable soon:** Dated local decisions already logged in the Flock corpus; the experiment needs no new corpus.
+- **Method sketch:** Vignette: keep vendor / switch vendor / switch vendor plus binding data rules / end program.
+  Perceived responsiveness and legitimacy as mediators, prior police trust as moderator (PLS-SEM).
+- **Venue:** Government Information Quarterly. Could be a Flock Study 2 extension; your call.
+- **Source:** https://fox8.com/news/can-cleveland-use-new-axon-cameras-replacing-flock-in-2027/amp
