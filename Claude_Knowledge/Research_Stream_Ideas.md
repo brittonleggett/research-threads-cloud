@@ -4713,3 +4713,13 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
   Perceived responsiveness and legitimacy as mediators, prior police trust as moderator (PLS-SEM).
 - **Venue:** Government Information Quarterly. Could be a Flock Study 2 extension; your call.
 - **Source:** https://fox8.com/news/can-cleveland-use-new-axon-cameras-replacing-flock-in-2027/amp
+
+## 2026-12-29: Does "we value you" wording soften a price increase, or backfire?
+- **Gap/question:** Price-increase emails often add appreciation language. One search found work on explanations,
+  regret and motive, but no test isolating polite wording (not a literature review). Came out of a confound in the
+  tariff vignettes.
+- **Why tractable soon:** Small online experiment; can reuse the Meridian Home stimuli.
+- **Method sketch:** Appreciation wording (yes/no) x stated cause (yes/no). Perceived sincerity and fairness as
+  mediators; relationship strength as moderator (PLS-SEM).
+- **Venue:** Journal of Service Research or Journal of Product & Brand Management. Scouting only.
+- **Nearest source seen:** https://www.emerald.com/insight/content/doi/10.1108/EJM-05-2022-0345/full/html

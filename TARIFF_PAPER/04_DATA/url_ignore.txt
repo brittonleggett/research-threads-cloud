@@ -12,3 +12,6 @@ https://www.digitalcommerce360.com/2026/05/19/home-depot-cost-changes-tariffs-oi
 https://qz.com/ikea-raising-prices-tariffs-trump-retail # already a corpus #8 source
 https://doi.org/10.1093/jcr/ucaf045 # literature
 https://marketing-bulletin.massey.ac.nz/marketing_bulletin_articles.html # literature lookup
+https://ideas.repec.org/a/aea/aecrev/v76y1986i4p728-41.html # literature
+https://www.emerald.com/insight/content/doi/10.1108/EJM-05-2022-0345/full/html # literature
+https://haslam.utk.edu/news/ut-haslam-researcher-finds-messaging-matters-in-price-increase-notifications/ # literature
