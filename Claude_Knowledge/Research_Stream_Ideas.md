@@ -4723,3 +4723,14 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
   mediators; relationship strength as moderator (PLS-SEM).
 - **Venue:** Journal of Service Research or Journal of Product & Brand Management. Scouting only.
 - **Nearest source seen:** https://www.emerald.com/insight/content/doi/10.1108/EJM-05-2022-0345/full/html
+
+## 2026-12-30: A named data-center line on the power bill: reassurance or lightning rod?
+- **Gap/question:** Arkansas reportedly added a bill line item funding plants under construction. Does itemizing a
+  data-center-related charge raise or lower perceived fairness compared with folding it into base rates? One general
+  web search found concern surveys and no direct test (not a literature review). Parallels the tariff word-vs-deed design.
+- **Why tractable soon:** Online experiment; Louisiana has a live case (Entergy and Meta).
+- **Method sketch:** Itemized vs. bundled x data center pays vs. costs shared. Perceived fairness and inferred motive
+  as mediators, utility trust as moderator (PLS-SEM).
+- **Venue:** Journal of Public Policy & Marketing or Energy Research & Social Science. Scouting only.
+- **Nearest sources seen (search summaries, not read):** https://policylab.rutgers.edu/?p=11393 ;
+  https://stateline.org/2026/02/05/with-electricity-bills-rising-some-states-consider-new-data-center-laws/
