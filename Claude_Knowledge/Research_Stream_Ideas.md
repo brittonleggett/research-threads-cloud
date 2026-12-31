@@ -4734,3 +4734,14 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
 - **Venue:** Journal of Public Policy & Marketing or Energy Research & Social Science. Scouting only.
 - **Nearest sources seen (search summaries, not read):** https://policylab.rutgers.edu/?p=11393 ;
   https://stateline.org/2026/02/05/with-electricity-bills-rising-some-states-consider-new-data-center-laws/
+
+## 2026-12-31: "You got a refund, and now you're raising prices?"
+- **Gap/question:** A Fed/Duke CFO survey reportedly finds few firms using tariff refunds to cut prices, while
+  expecting further increases in 2027. Does knowing a firm received a refund make its next price increase seem
+  less fair, even when the new cause is unrelated? Extends idea 22 (who keeps the refund) to the next pricing
+  decision. One search found polls and news, no experiment (not a literature review).
+- **Why tractable soon:** Online experiment; can reuse the Meridian Home stimuli.
+- **Method sketch:** Refund status (none mentioned / refund kept / refund shared) x new cause (stated / none).
+  Perceived fairness and opportunism as mediators, price-history memory or tariff attitude as moderator (PLS-SEM).
+- **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Marketing. Scouting only.
+- **Source (search summary, not read):** https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027/

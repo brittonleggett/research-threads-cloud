@@ -3,11 +3,11 @@ ref,item,status_as_of_2026-10-02,next_check,last_checked
 C23,Loudoun County final vote on 12-month pause,CLOSED: Loudoun resolved (L191),9999-12-31,2026-12-25
 C28,NAACP v. X.AI: DOJ Fifth Circuit appeal (filed 09-18) and stay motion (09-21),CLOSED: superseded by C28g,9999-12-31,2026-12-25
 C15,"Resilient Tech Park appeal, LA Second Circuit",CLOSED: duplicate of C15b,9999-12-31,2026-12-25
-L114,SC PSC Docket 2026-158-E reconsideration petition,complaint dismissed by Order 2026-525 on 09-14; reconsideration pending,2026-10-16,2026-10-02
+L114,SC PSC 2026-158-E: appeal of Order 2026-525 / 2026-659 (filer and status),Reconsideration DENIED by Order 2026-659 on 2026-10-23; Oct 30 court filing attaches it,2027-03-01,2026-12-31
 L038,Charlotte moratorium extension,CLOSED 2026-12-27: already resolved | Hearing Oct 12 held per schedule; council vote outcome not found by WebSearch 2026-10-14 (search summary only). Current pause expires Nov 5; 11 months thru 2027-10-11 (GovTech) vs 9 months (WFAE) still unreconciled,9999-12-31,2026-12-27, vote Oct 26]
 KY-Louisville,Louisville moratorium vote,CLOSED 2026-12-27: already resolved | RESOLVED 2026-10-11: passed 6-month moratorium 24-1 on 2026-08-13 (WAVE/LPM/WDRB search results agree; one-year amendment failed 10-15); WBKO failed claim is wrong; already corpus #50,9999-12-31,2026-12-27
 L111,Salem Township PA original meeting date,Times Leader says Jul 13 and Jul 23 in two articles; check township minutes,2026-10-16,2026-10-02
-L112,Imperial County CEQA case (Anderholt) post-judgment,judgment entered Sept 9; check for appeal,2026-10-23,2026-10-02
+L112,Imperial County CEQA case (Anderholt) post-judgment,CLOSED 2026-12-31: duplicate of L112b,9999-12-31,2026-12-31
 L150,St. Charles Parish LA - regulations ordinance followed (L181 adopted ~Jun 1); remaining: confirm Jun 1 date and vote via parish minutes/ordinance number; follow-on noise ordinance status,"CLOSED 2026-12-27: adopted ~Jun 1 per Herald-Guide refetch (L181); tally and ordinance number still unknown (parish minutes, manual); source https://www.heraldguide.com/featured/parish-council-unanimously-approves-first-data-center-regulations/",9999-12-31,2026-12-27
 C28b,NAACP v. X.AI 5th Cir No. 26-60806: Oct 19 order DENIED US stay motion (district court not yet decided; refile allowed). Next: district docket on US participation / PI ruling,CLOSED: superseded by C28g,9999-12-31,2026-12-25
 L038b,Charlotte extension vote: search results (Bisnow/GovTech/WUNC) now say council vote is Oct 26 (not Oct 20); proposed up to 11 months thru 2027-10-11; staff may ask 9. Search-summary level only,CLOSED 2026-12-27: already resolved | verify via city/WUNC fetch after vote,9999-12-31,2026-12-27, vote Oct 26]
@@ -25,7 +25,7 @@ LPSC Meta Hyperion: Entergy gas-plant expansion (7 more units) and Meta financin
 C23d,Loudoun pause RESOLVED 2026-11-25 -> L191 (7-1-1 adopted Nov 17). Next: Phase 2 standards (~Jul 2027) or applicant litigation,none,2027-03-01,2026-11-25
 L190c,Minneapolis: veto SUSTAINED Nov 20 (search summary of city page); new ordinance at Planning Commission Dec 14 hearing; council expected Dec 17,CLOSED: passed 12-0 on 2026-12-17 (L207),9999-12-31,2026-12-25
 L193b,LPSC Entergy 7-plant Meta vote: date now Dec 16 (ibtimes; outcome not found 2026-12-16; Sierra Club reopen motion L204); earlier: date CONFLICT (Dec 8 vs Dec 16 Shreveport unconfirmed); injunction motion filed ~Dec 2 (L202); no outcome found 2026-12-09,CLOSED: PSC approved 4-1 on 2026-12-16 (L206),9999-12-31,2026-12-25
-C28g,NAACP v. xAI/SpaceXAI: PI ruling on mobile-turbine injunction; Nov 2 'must have air permits' ruling text; MDEQ Nov 9-10 hearing outcome (C28f),2026-12-16 search: PI still pending, no Dec ruling; needs CourtListener 3:26-cv-00074,2027-01-06,2026-12-16
+C28g,NAACP v. xAI/SpaceXAI: PI ruling; certification for interlocutory appeal (moved Nov 6); MDEQ follow-up,2026-12-31 search: no PI ruling found; needs CourtListener 3:26-cv-00074,2027-01-20,2026-12-31
 L199,LA PSC final vote on Entergy/Meta 7 gas plants (second Meta data center),CLOSED: see L206,9999-12-31,2026-12-25
 L206b,LPSC 7-plant approval: rehearing request or appeal in 19th JDC (and outcome of L193 directive suit),Created 2026-12-25,2027-01-29,2026-12-25
 L212b,Ascension Parish: moratorium (L212) expiry / HIDF ordinance vote; confirm Oct 26 vote from minutes,open,2027-01-25,2026-12-27
