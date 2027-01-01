@@ -21,3 +21,9 @@ https://www.emerald.com/insight/content/doi/10.1108/10610421211276330/full/html 
 https://doi.org/10.1007/s11747-008-0121-1 # literature
 https://doi.org/10.1007/s00038-012-0416-3 # literature
 https://doi.org/10.1111/ajps.12357 # literature
+https://doi.org/10.1002/cb.1697 # literature
+https://link.springer.com/content/pdf/10.1057/palgrave.jt.5740100.pdf # literature
+https://doi.org/10.1108/03090560710773318 # literature
+https://doi.org/10.1016/j.jbusres.2008.05.017 # literature
+https://ideas.repec.org/a/eee/jbrese/v62y2009i6p588-593.html # literature
+https://doi.org/10.1509/jmkg.70.4.136 # literature

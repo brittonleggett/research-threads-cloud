@@ -4745,3 +4745,14 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
   Perceived fairness and opportunism as mediators, price-history memory or tariff attitude as moderator (PLS-SEM).
 - **Venue:** Journal of Public Policy & Marketing or Journal of Consumer Marketing. Scouting only.
 - **Source (search summary, not read):** https://fortune.com/2026/12/27/tariff-refunds-fed-survey-companies-customers-prices-2027/
+
+## 2027-01-01: When the tariff goes away but the surcharge-era price stays
+- **Gap/question:** After a tariff is struck down, some prices are expected to stay where they are. Do consumers
+  judge a price that stays high as less fair when the firm had earlier named the tariff as the cause than when
+  it gave no cause? This would be a possible later cost of the explicit attribution that H1a predicts helps.
+  One search found economic commentary on sticky prices and no experiment (not a literature review).
+- **Why tractable soon:** Two-stage online experiment; reuses the Study 2 explicit and silent vignettes.
+- **Method sketch:** Earlier message (tariff named / no cause) x later price after removal (stays / partly
+  falls). Fairness and opportunism as mediators, trust and word of mouth as outcomes (PLS-SEM).
+- **Venue:** Journal of Consumer Marketing or Journal of Product & Brand Management. Scouting only.
+- **Source (search summary, not read):** https://www.npr.org/2026/02/25/nx-s1-5724002/trump-tariffs-consumer-prices
