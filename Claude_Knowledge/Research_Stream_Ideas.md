@@ -4756,3 +4756,13 @@ No new standalone idea. Meat observation: the trimmings out-of-quota duty suspen
   falls). Fairness and opportunism as mediators, trust and word of mouth as outcomes (PLS-SEM).
 - **Venue:** Journal of Consumer Marketing or Journal of Product & Brand Management. Scouting only.
 - **Source (search summary, not read):** https://www.npr.org/2026/02/25/nx-s1-5724002/trump-tariffs-consumer-prices
+
+## 2027-01-02: Do holiday-season comment windows make a permit process seem unfair?
+- **Gap/question:** Does the length or timing of a public comment window (e.g., over holidays) change how fair and
+  legitimate residents judge a permit decision, apart from the outcome? One search found process-vs-outcome siting work
+  and no test of window timing (not a literature review).
+- **Why tractable soon:** Online vignette experiment; live Louisiana examples (SpaceX permit comment periods).
+- **Method sketch:** Window (short/long) x timing (holiday/ordinary) x outcome (approve/deny). Perceived voice and
+  procedural fairness as mediators, project support as moderator (PLS-SEM).
+- **Venue:** Journal of Public Policy & Marketing or Energy Research & Social Science. Scouting only.
+- **Nearest source seen (search summary, not read):** https://ideas.repec.org/p/osf/socarx/8xf3m_v1.html

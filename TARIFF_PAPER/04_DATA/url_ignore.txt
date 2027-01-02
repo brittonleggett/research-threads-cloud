@@ -27,3 +27,4 @@ https://doi.org/10.1108/03090560710773318 # literature
 https://doi.org/10.1016/j.jbusres.2008.05.017 # literature
 https://ideas.repec.org/a/eee/jbrese/v62y2009i6p588-593.html # literature
 https://doi.org/10.1509/jmkg.70.4.136 # literature
+https://academic.oup.com/jcr/advance-article/doi/10.1093/jcr/ucaf045/8195730 # literature
